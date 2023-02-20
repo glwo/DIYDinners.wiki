@@ -1,4 +1,4 @@
-# DIYDinners Feature List
+# Feature List
 
 ## Minimum MVP Features
 
