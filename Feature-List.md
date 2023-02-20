@@ -1,23 +1,35 @@
 # DIYDinners Feature List
 
-## 1. Business Page
-* Users can sign up, log in and log out as a business account
-* Users can use a demo log in feature to realm the site
-* Users can realm the site to see business pages and reviews without needing to be logged in
-* Logged in users can create multiple business pages
-## 2. Search / filters (read & create with backend)
-* Users can filter by type of business, rating stars, price range, name
-* Users can create a customized filter (stores to the database)
-## 3. Reviews / ratings:
-* Logged in user can create review if they do not own the business they are currently viewing.
-* Logged in user can update and delete reviews they own.
-* Reviews can be viewed (GET) at the business page they belong to by all users (no log in required).
-* Reviews are composed of a text paragraph and rating (1 to 5 stars).
-## 4. Map (technically just read)
-* Users that their own business page(s) can create a map for their respective business location
-* Users that own business page(s) can update their  location
-* Users that own business page(s) can remove their location
-* Other users can view the map based on the location of that particular business
+## Minimum MVP Features
+
+## 1. Recipe Page
+* Users can sign up, log in and log out
+* Users can use a demo login feature to roam the site
+* Users can traverse the site to see recipe pages and reviews without needing to be logged in
+* Logged-in users can create multiple recipe pages
+
+## 2. Reviews / ratings:
+* Logged-in users can create reviews if they do not own the recipe they currently view.
+* Logged-in users can update and delete reviews they own.
+* Reviews can be viewed (GET) at the business page they belong to by all users (no login required).
+* Reviews comprise a text paragraph and rating (1 to 5 stars).
+
+## Additional MVP Features
+
+## 3 Grocery List. 
+* Users can add a recipe to their cart, transferring all of the recipe's ingredients to their personal cart sorted by recipe.
+* Users can remove recipes and individual items from their cart.
+* Users can view their cart and its ingredients.
+
+## 4. Likes
+* Logged-in users can like and unlike posts
+* Likes are able to be viewed on the recipe and splash page
+
+## Bonus Features
+
 ## 5. Profile page
-* Logged in user can view their profiles data
-* Logged in user can update their profiles data
+* Logged-in users can view their profiles data
+* Logged-in users can update their profiles data
+
+## 6. Changing Theme Color
+* Users can decide between light and dark themes without needing to be logged in
