@@ -66,9 +66,9 @@ When I'm on the / page:
 
     + When I'm on the /recipe/:id pages:
 
-        * I can click "Edit" to make permanent changes to my Business.
+        * I can click "Edit" to make permanent changes to my Recipe.
 
-            - So that I can fix any errors I make in my Business.
+            - So that I can fix any errors I make in my Recipe.
 
 ## Deleting Recipes
 - As a logged-in user, I want to be able to delete my Recipe by clicking a Delete button on my recipe's page.
@@ -97,19 +97,19 @@ When I'm on the / page:
 
         * I can view the content of the Recipe, as well as the associated Reviews.
 
-            - So that I can read and interact with the reviews of the business as well as add and update my own reviews.
+            - So that I can read and interact with the reviews of the recipes as well as add and update my own reviews.
 
 ## Updating Reviews
 - As a logged-in user, I want to be able to edit my Review by clicking an Edit button associated with the Review on a Recipe page.
 
-    + When I'm on the /business/:id pages:
+    + When I'm on the /recipe/:id pages:
 
         * I can click "Edit" to make permanent changes to my Review.
 
             - So that I can fix any errors I make in my Review.
 
 ## Deleting Reviews
-- As a logged-in user, I want to be able to delete my Review by clicking a Delete button on my Business page.
+- As a logged-in user, I want to be able to delete my Review by clicking a Delete button on my Recipe page.
 
     + When I'm on the /business/:id, pages:
 
@@ -119,14 +119,14 @@ When I'm on the / page:
 # :framed_picture: Profile
 
 ## Viewing Profile
-- As a logged in user, I want to be able to view the details of my profile.
+- As a logged-in user, I want to be able to view the details of my profile.
 
     + When I'm on the /profile/ page:
 
         * I can view the content of my Profile, and see my profile picture
 
 ## Updating Profile
-- As a logged in user, I want to be able to edit my Profile by clicking an Edit button associated with my profile on the profile page.
+- As a logged-in user, I want to be able to edit my Profile by clicking an Edit button associated with my profile on the profile page.
     + When I'm on the /profile/ page:
 
         * I can click "Edit" to make permanent changes to my Profile.
