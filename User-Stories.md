@@ -59,7 +59,7 @@ When I'm on the / page:
 
             - I can view the content of the Recipe, as well as the associated Reviews.
 
-                * So that I can read and interact with the reviews of the business as well as add and update my reviews.
+                * So that I can read and interact with the reviews of the recipe as well as add and update my reviews.
 
 ## Updating Recipes
 - As a logged-in user, I want to be able to edit my Recipe by clicking an Edit button associated with the Recipe on my recipe's page.
@@ -111,7 +111,7 @@ When I'm on the / page:
 ## Deleting Reviews
 - As a logged-in user, I want to be able to delete my Review by clicking a Delete button on my Recipe page.
 
-    + When I'm on the /business/:id, pages:
+    + When I'm on the /recipe/:id, pages:
 
         * I can click "Delete" to permanently delete a review I have posted.
             - So that when I need to remove my review because it is no longer relevant it is easy to do so.
