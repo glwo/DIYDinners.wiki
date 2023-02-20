@@ -41,6 +41,8 @@
 
 # :briefcase: Recipes
 
+## Create Recipes
+
 - As a logged-in user, I want to be able to create a recipe.
 When I'm on the / page:
     + I can create and submit a new Recipe.
