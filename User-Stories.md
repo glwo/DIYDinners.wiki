@@ -46,7 +46,7 @@ When I'm on the / page:
     + I can create and submit a new Recipe.
 
 
-## Viewing Businesses
+## Viewing Recipes
 - As a logged-in or logged-out user, I want to be able to view all recipes listed within the site.
 
     + When I'm on the / page:
