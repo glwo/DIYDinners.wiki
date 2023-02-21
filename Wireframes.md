@@ -9,4 +9,7 @@
 ![signupPageWireframe](https://user-images.githubusercontent.com/112520930/220214922-e4726fb6-8619-4135-ade0-27fb7e26b183.png)
 
 ## Splash Page
+
 ![splashPageWireFrame](https://user-images.githubusercontent.com/112520930/220215642-fe37aa33-21ee-44d5-83ed-6105f0d778e3.png)
+
+## Recipe Page
