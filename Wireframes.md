@@ -14,4 +14,5 @@
 
 ## Recipe Page
 
-![recipeWireFrame](https://user-images.githubusercontent.com/112520930/220216353-41d065a7-eeda-41a5-8061-c715b43df5e0.png)
+![recipeWireFrame](https://user-images.githubusercontent.com/112520930/220216572-db2aee44-5270-4a1b-97d4-880d72645268.png)
+
