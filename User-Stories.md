@@ -130,3 +130,8 @@ When I'm on the / page:
     + When I'm on the /profile/ page:
 
         * I can click "Edit" to make permanent changes to my Profile.
+
+## Site Theme
+- As a logged-in user, I want to be able to select a theme for my viewing pleasure
+    + When I'm on any page:
+          * I can select a different theme that alters the colors of my local site.
