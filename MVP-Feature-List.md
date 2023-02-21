@@ -7,6 +7,9 @@
 * Users can use a demo login feature to roam the site
 * Users can traverse the site to see recipe pages and reviews without needing to be logged in
 * Logged-in users can create multiple recipe pages
+* Logged-in users can delete a recipe if they are the author
+* Logged-in users can update a recipe if they are the author
+
 
 ## 2. Reviews / ratings:
 * Logged-in users can create reviews if they do not own the recipe they currently view.
