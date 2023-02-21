@@ -21,9 +21,9 @@
 * Users can remove recipes and individual items from their cart.
 * Users can view their cart and its ingredients.
 
-## 4. Likes
-* Logged-in users can like and unlike posts
-* Likes are able to be viewed on the recipe and splash page
+## 4. Recipe Box
+* Logged-in users can save recipes for later.
+* Logged-in users can remove recipes from their recipe box.
 
 ## Bonus Features
 
