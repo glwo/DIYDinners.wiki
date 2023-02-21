@@ -134,4 +134,5 @@ When I'm on the / page:
 ## Site Theme
 - As a logged-in user, I want to be able to select a theme for my viewing pleasure
     + When I'm on any page:
+
           * I can select a different theme that alters the colors of my local site.
