@@ -131,6 +131,8 @@ When I'm on the / page:
 
         * I can click "Edit" to make permanent changes to my Profile.
 
+# Theme
+
 ## Select Theme
 - As a logged-in user, I want to be able to select a theme.
     + When I'm on any page:
